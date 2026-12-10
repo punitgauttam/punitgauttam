@@ -24,7 +24,6 @@ class Punit:
 | 🥇 | [**UniFinOps**](https://github.com/punitgauttam/unifinops) | Multi-agent LLM system for university finance operations | 6 hand-written tool-using agents behind a deterministic state machine · hybrid RAG (pgvector + full-text) · human-in-the-loop approvals and audit trail · queued workers and multi-replica deployment · CI-gated agent evals · 330+ tests |
 | 🥈 | [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | Research reproduction of Stoll et al. (BMVC 2018) on PHOENIX14T | Re-implemented from the paper alone in PyTorch · bit-exact metrics · Transformer model at **17.34 test BLEU-4, compared with 15.26 published** · Slurm GPU cluster |
 | 🥉 | [**Restaurant Market Expansion**](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML) | Reproducible ML study ranking 100 US metros from Census data | Strict time cutoff and held-out evaluation · white-space scoring beat population and Ridge baselines · tested one-command pipeline |
-| 4 | [**Log Analyzer**](https://github.com/punitgauttam/log-analyzer) | Hybrid regex + LLM log diagnosis tool | Rule-based pre-filtering feeds an LLM that finds root causes · works with OpenAI or a local Mistral |
 
 ## 🧰 Tech stack
 
