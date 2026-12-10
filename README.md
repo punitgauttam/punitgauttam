@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="banner.svg" alt="Punit Kumar Gautam: Applied AI / ML Engineer" width="100%"/>
+  <img src="banner.svg" alt="Punit Gautam: Applied AI / ML Engineer" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/punit-gautam-a24575251"><img src="https://img.shields.io/badge/LinkedIn-Punit%20Gautam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Plaksha%20University-MS%20AI-22d3ee?style=for-the-badge&labelColor=0b1220" alt="MS AI at Plaksha University"/>
-  <img src="https://img.shields.io/badge/Open%20to-Applied%20AI%20%2F%20ML%20roles-4ade80?style=for-the-badge&labelColor=0b1220" alt="Open to Applied AI / ML roles"/>
 </p>
 
 ```python
@@ -14,18 +13,18 @@ class Punit:
     building    = ["multi-agent LLM systems", "RAG pipelines", "LLM evals", "MLOps"]
     research    = "sign language production: German text -> DGS gloss (PHOENIX14T)"
     previously  = ["ML Intern @ CDAC Mohali", "Data Science Intern @ Celebal Technologies"]
+    stack       = {"ml": ["PyTorch", "Transformers", "scikit-learn"], "sys": ["FastAPI", "Postgres/pgvector", "Docker"]}
     philosophy  = "LLMs explain, tested code decides, and every result gets evaluated honestly"
-    looking_for = "Applied AI / ML Engineering / LLM Engineering roles"
 ```
 
 ## 🚀 Featured projects
 
-| Project | What it does | Highlights |
-|---|---|---|
-| [**UniFinOps**](https://github.com/punitgauttam/unifinops) | Multi-agent LLM system for university finance operations | 6 tool-using agents behind a deterministic state machine, hybrid RAG (pgvector), human-in-the-loop approvals, audit trail, multi-replica deployment, CI-gated agent evals, 330+ tests |
-| [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | PyTorch reproduction and extension of Stoll et al. (BMVC 2018) | Transformer Text-to-Gloss model at **17.34 test BLEU-4, compared with 15.26 published**; trained on a Slurm GPU cluster |
-| [**Restaurant Market Expansion**](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML) | Reproducible ML study ranking 100 US metros from Census data | White-space scoring beat population and Ridge baselines on held-out 2018–21 outcomes |
-| [**Log Analyzer**](https://github.com/punitgauttam/log-analyzer) | Hybrid regex + LLM log diagnosis tool | Finds error patterns, likely root causes and fixes; OpenAI or local Mistral |
+| # | Project | What it is | Why it stands out |
+|:-:|---|---|---|
+| 🥇 | [**UniFinOps**](https://github.com/punitgauttam/unifinops) | Multi-agent LLM system for university finance operations | 6 hand-written tool-using agents behind a deterministic state machine · hybrid RAG (pgvector + full-text) · human-in-the-loop approvals and audit trail · queued workers and multi-replica deployment · CI-gated agent evals · 330+ tests |
+| 🥈 | [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | Research reproduction of Stoll et al. (BMVC 2018) on PHOENIX14T | Re-implemented from the paper alone in PyTorch · bit-exact metrics · Transformer model at **17.34 test BLEU-4, compared with 15.26 published** · Slurm GPU cluster |
+| 🥉 | [**Restaurant Market Expansion**](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML) | Reproducible ML study ranking 100 US metros from Census data | Strict time cutoff and held-out evaluation · white-space scoring beat population and Ridge baselines · tested one-command pipeline |
+| 4 | [**Log Analyzer**](https://github.com/punitgauttam/log-analyzer) | Hybrid regex + LLM log diagnosis tool | Rule-based pre-filtering feeds an LLM that finds root causes · works with OpenAI or a local Mistral |
 
 ## 🧰 Tech stack
 
