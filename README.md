@@ -27,7 +27,7 @@ class Punit:
 | [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | PyTorch reproduction of Stoll et al. (BMVC 2018) on PHOENIX14T: German text → DGS gloss → pose | Transformer reaches **17.34 test BLEU-4** vs 15.26 published (dev-only selection, single test run) |
 | [**Dry Eye and Insomnia Detection**](https://github.com/punitgauttam/dry-eye-insomnia-detection) | Clinical + image ML on a 99-participant dry-eye dataset with a label-leakage audit and a cited-evidence RAG assistant | Nested CV over 92 configs: non-leaky ROC-AUC 0.660 ± 0.124, no gain over a 0.695 baseline, reported as such |
 
-Also: [Restaurant Market Expansion](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML), a reproducible ML study ranking 100 US metros from Census data with a strict time cutoff.
+Also: [Restaurant Market Expansion](https://github.com/punitgauttam/restaurant-market-expansion-ml), a reproducible ML study ranking 100 US metros from Census data with a strict time cutoff.
 
 ## 🧰 Tech stack
 
