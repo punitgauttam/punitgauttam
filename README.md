@@ -7,6 +7,8 @@
   <img src="https://img.shields.io/badge/Plaksha%20University-MS%20AI-22d3ee?style=for-the-badge&labelColor=0b1220" alt="MS AI at Plaksha University"/>
 </p>
 
+I'm **Punit Kumar Gautam**, an MS in Artificial Intelligence student at **Plaksha University**. I build LLM agent systems, retrieval pipelines and ML models, and I care about evaluating them honestly: held-out tests, leakage checks and reporting results that don't beat the baseline.
+
 ```python
 class Punit:
     role        = "MS in Artificial Intelligence @ Plaksha University"
@@ -19,11 +21,13 @@ class Punit:
 
 ## 🚀 Featured projects
 
-| # | Project | What it is | Why it stands out |
-|:-:|---|---|---|
-| 🥇 | [**UniFinOps**](https://github.com/punitgauttam/unifinops) | Multi-agent LLM system for university finance operations | 6 hand-written tool-using agents behind a deterministic state machine · hybrid RAG (pgvector + full-text) · human-in-the-loop approvals and audit trail · queued workers and multi-replica deployment · CI-gated agent evals · 330+ tests |
-| 🥈 | [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | Research reproduction of Stoll et al. (BMVC 2018) on PHOENIX14T | Re-implemented from the paper alone in PyTorch · bit-exact metrics · Transformer model at **17.34 test BLEU-4, compared with 15.26 published** · Slurm GPU cluster |
-| 🥉 | [**Restaurant Market Expansion**](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML) | Reproducible ML study ranking 100 US metros from Census data | Strict time cutoff and held-out evaluation · white-space scoring beat population and Ridge baselines · tested one-command pipeline |
+| Project | What it is | Result |
+|---|---|---|
+| [**UniFinOps**](https://github.com/punitgauttam/unifinops) | Multi-agent LLM system for university finance operations: 6 hand-written tool-using agents, a deterministic orchestrator, hybrid RAG, human approvals | 0 unsafe outcomes across 74 prompt-injection cases · ~200–240 req/s on one laptop · 331 unit + 77 integration tests |
+| [**Sign Language Production**](https://github.com/punitgauttam/phoenix14t-sign-language-production) | PyTorch reproduction of Stoll et al. (BMVC 2018) on PHOENIX14T: German text → DGS gloss → pose | Transformer reaches **17.34 test BLEU-4** vs 15.26 published (dev-only selection, single test run) |
+| [**Dry Eye and Insomnia Detection**](https://github.com/punitgauttam/dry-eye-insomnia-detection) | Clinical + image ML on a 99-participant dry-eye dataset with a label-leakage audit and a cited-evidence RAG assistant | Nested CV over 92 configs: non-leaky ROC-AUC 0.660 ± 0.124, no gain over a 0.695 baseline, reported as such |
+
+Also: [Restaurant Market Expansion](https://github.com/punitgauttam/Restaurant-Market-Expansion-ML), a reproducible ML study ranking 100 US metros from Census data with a strict time cutoff.
 
 ## 🧰 Tech stack
 
